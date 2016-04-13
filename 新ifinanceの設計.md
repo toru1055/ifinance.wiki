@@ -32,23 +32,17 @@
 ## データ構成
 ifinanceを作り変えることを前提に新テーブル構成にする
 
-### Industry: 業界
-* id, name
-
-### Company: 企業
-* id, name, feature
-
-### News
-* id, url, title, description, ma_terms, announcedTime, collectedTime, estimatedFlag
-
-### CompanyIndustry
-* companyId, industryId
-
-### NewsIndustry
-* newsId, industryId
-
-### NewsCompany
-* newsId, companyId
-
-### Subscription
-* id, url, scraperClassName, fixedCompanyId, fixedIndustryId
+* Industry: 業界
+ * id, name
+* Company: 企業
+ * id, name, feature
+* News
+ * id, url, title, description, ma_terms, announcedTime, collectedTime, estimatedFlag
+* CompanyIndustry
+ * companyId, industryId
+* NewsIndustry
+ * newsId, industryId
+* NewsCompany
+ * newsId, companyId
+* Subscription
+ * id, url, scraperClassName, fixedCompanyId, fixedIndustryId
