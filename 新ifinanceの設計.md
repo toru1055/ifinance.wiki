@@ -29,7 +29,9 @@
 * Job Scheduler: Rundeck
 * Docker使う
 
-## データ構成: ifinanceを作り変えることを前提に新テーブル構成にする
+## データ構成
+ifinanceを作り変えることを前提に新テーブル構成にする
+
 ### Industry: 業界
 * id, name
 
