@@ -37,9 +37,12 @@ ifinanceを作り変えることを前提に新テーブル構成にする
 * Industry: 業界
  * id, name
 * Company: 企業
- * id, name, feature
+ * id, name, feature, ma
 * News
- * id, url, title, description, ma_terms, announcedTime, collectedTime, estimatedFlag
+ * id, url, title, description,
+ * ma_title, ma_description,
+ * announcedTime, collectedTime, 
+ * estimatedFlag, subscriptionId
 * CompanyIndustry
  * companyId, industryId
 * NewsIndustry
@@ -47,4 +50,4 @@ ifinanceを作り変えることを前提に新テーブル構成にする
 * NewsCompany
  * newsId, companyId
 * Subscription
- * id, url, scraperClassName, fixedCompanyId, fixedIndustryId
+ * id, url, scraperClassName, fixedCompanyId, fixedIndustryId, privateFlag
