@@ -27,7 +27,9 @@
 * DB: postgreSQL
 * OR Mapper: Hibernate
 * Job Scheduler: Rundeck
-* Docker使う
+* Docker, Screwdriver, Chef などなど使う
+* App系のテストのなんか
+* apache/nginx
 
 ## データ構成
 ifinanceを作り変えることを前提に新テーブル構成にする
