@@ -30,24 +30,3 @@
 * Docker, Screwdriver, Chef などなど使う
 * App系のテストのなんか
 * apache/nginx
-
-## データ構成
-ifinanceを作り変えることを前提に新テーブル構成にする
-
-* Industry: 業界
- * id, name
-* Company: 企業
- * id, name, feature, ma
-* News
- * id, url, title, description,
- * ma_title, ma_description,
- * announcedTime, collectedTime, 
- * estimatedFlag, subscriptionId
-* CompanyIndustry
- * companyId, industryId
-* NewsIndustry
- * newsId, industryId
-* NewsCompany
- * newsId, companyId
-* Subscription
- * id, url, scraperClassName, fixedCompanyId, fixedIndustryId, privateFlag
