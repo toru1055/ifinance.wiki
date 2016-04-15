@@ -30,3 +30,11 @@
 * Docker, Screwdriver, Chef などなど使う
 * App系のテストのなんか
 * apache/nginx
+
+## リポジトリ構成
+* ifinance-common: orm実装など共有リソース
+* ifinance-api
+* ifinance-batch
+* ifinance-admin
+* ifinance-ios
+* ifinance-android
