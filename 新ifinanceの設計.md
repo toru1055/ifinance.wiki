@@ -33,8 +33,14 @@
 
 ## リポジトリ構成
 * ifinance-common: orm実装など共有リソース
+ * jp.thotta.ifinance2.common
 * ifinance-api
+ * jp.thotta.ifinance2.api
 * ifinance-batch
+ * jp.thotta.ifinance2.batch
 * ifinance-admin
+ * jp.thotta.ifinance2.admin
 * ifinance-ios
+ * jp.thotta.ifinance2.ios
 * ifinance-android
+ * jp.thotta.ifinance2.android
