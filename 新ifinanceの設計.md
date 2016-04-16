@@ -27,9 +27,11 @@
 * DB: postgreSQL
 * OR Mapper: Hibernate
 * Job Scheduler: Rundeck
-* Docker, Screwdriver, Chef などなど使う
+* Screwdriver, Chef などなど使う
 * App系のテストのなんか
 * apache/nginx
+* web framework: Spring
+* Logger: log4j
 
 ## リポジトリ構成
 * ifinance-core: orm実装など共有リソース
