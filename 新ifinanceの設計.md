@@ -34,8 +34,8 @@
 * Logger: log4j
 
 ## リポジトリ構成
-* ifinance-core: orm実装など共有リソース
- * jp.thotta.ifinance.core
+* ifinance-common: Entity class や 共通処理
+ * jp.thotta.ifinance.common
 * ifinance-api
  * jp.thotta.ifinance.api
 * ifinance-batch
