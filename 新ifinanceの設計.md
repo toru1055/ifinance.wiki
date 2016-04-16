@@ -32,15 +32,15 @@
 * apache/nginx
 
 ## リポジトリ構成
-* ifinance-common: orm実装など共有リソース
- * jp.thotta.ifinance2.common
+* ifinance-core: orm実装など共有リソース
+ * jp.thotta.ifinance.core
 * ifinance-api
- * jp.thotta.ifinance2.api
+ * jp.thotta.ifinance.api
 * ifinance-batch
- * jp.thotta.ifinance2.batch
+ * jp.thotta.ifinance.batch
 * ifinance-admin
- * jp.thotta.ifinance2.admin
+ * jp.thotta.ifinance.admin
 * ifinance-ios
- * jp.thotta.ifinance2.ios
+ * jp.thotta.ifinance.ios
 * ifinance-android
- * jp.thotta.ifinance2.android
+ * jp.thotta.ifinance.android
