@@ -1,0 +1,24 @@
+# entityパッケージの設計
+* jp.thotta.ifinance.common.entityの設計
+* 最初は必要最低限で
+
+## Industry
+* Integer id
+* String name
+
+## Subscription
+* Integer id
+* String url
+* String scraperClassName
+* Boolean privateFlag
+* @ManyToOne Industry fixedIndustry
+
+## News
+* Long id
+* String url
+* String title
+* String description
+* Date announcedDate
+* Date collectedDate
+* @ManyToOne Subscription subscription
+* @ManyToMany List<Industry> industries
