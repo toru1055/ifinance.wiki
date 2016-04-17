@@ -21,4 +21,4 @@
 * Date announcedDate
 * Date collectedDate
 * @ManyToOne Subscription subscription
-* @ManyToMany List<Industry> industries
+* @ManyToMany List< Industry > industries
