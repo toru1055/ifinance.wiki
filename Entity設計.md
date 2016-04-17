@@ -21,4 +21,8 @@
 * Date announcedDate
 * Date collectedDate
 * @ManyToOne Subscription subscription
-* @ManyToMany List< Industry > industries
+* @OneToMany List< NewsIndustry > newsIndustryList
+
+## NewsIndustry
+* @ManyToOne Long newsId
+* @ManyToOne Integer industryId
