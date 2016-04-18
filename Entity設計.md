@@ -9,7 +9,7 @@
 ## Subscription
 * Integer id
 * String url
-* String scraperClassName
+* String scraper
 * Boolean privateFlag
 * @ManyToOne Industry fixedIndustry
 
