@@ -6,10 +6,14 @@
 * Integer id
 * String name
 
+## Scraper
+* Integer id
+* String className
+
 ## Subscription
 * Integer id
 * String url
-* String scraper
+* @ManyToOne Scraper scraper
 * Boolean privateFlag
 * @ManyToOne Industry fixedIndustry
 
