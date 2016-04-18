@@ -8,7 +8,7 @@
 
 ## Scraper
 * Integer id
-* String className
+* String name
 
 ## Subscription
 * Integer id
