@@ -30,3 +30,14 @@
 ## NewsIndustry
 * @ManyToOne Long newsId
 * @ManyToOne Integer industryId
+
+# daoパッケージの設計
+* adminツール（コマンドラインツール）の機能を想定して、各Entityに欲しい機能を付ける
+
+## IndustryManager
+* void add(Industry)
+* List< Industry > selectAll()
+
+## ScraperManager
+* void add(Scraper)
+* List< Scraper > selectAll()
