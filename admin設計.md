@@ -3,7 +3,6 @@
 
 ## パッケージ構成
 * jp.thotta.ifinance.admin.tool
-* jp.thotta.ifinance.admin.core
 * jp.thotta.ifinance.admin.web
 
 ## toolの機能要件
