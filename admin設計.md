@@ -7,9 +7,22 @@
 * jp.thotta.ifinance.admin.web
 
 ## toolの機能要件
-* ifinance-admin subscription list
-* ifinance-admin subscription add < name >
-* 業界の追加・削除
-* 業界一覧取得
-* Scraperの追加・削除
-* Scraperの一覧取得
+* subscription-tool
+ * ifinance-admin subscription list
+ * ifinance-admin subscription add
+ * ifinance-admin subscription show < id >
+ * ifinance-admin subscription update < id >
+* industry-tool
+ * ifinance-admin industry list
+ * ifinance-admin industry add < name >
+ * ifinance-admin industry show < id >
+ * ifinance-admin industry update < id >
+ * ifinance-admin industry export < file-path >
+ * ifinance-admin industry import < file-path >
+* scraper-tool
+ * ifinance-admin scraper list
+ * ifinance-admin scraper add < name >
+ * ifinance-admin scraper show < id >
+ * ifinance-admin scraper update < id >
+ * ifinance-admin scraper export < file-path >
+ * ifinance-admin scraper import < file-path >
