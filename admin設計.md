@@ -7,21 +7,21 @@
 
 ## toolの機能要件
 * subscription-tool
- * ifinance-admin list subscription
- * ifinance-admin add subscription
- * ifinance-admin show subscription < id >
- * ifinance-admin update subscription < id >
+ * ifinance-admin subscription list
+ * ifinance-admin subscription add
+ * ifinance-admin subscription show < id >
+ * ifinance-admin subscription update < id >
 * industry-tool
- * ifinance-admin list industry
- * ifinance-admin add industry < name >
- * ifinance-admin show industry < id >
- * ifinance-admin update industry < id >
- * ifinance-admin export industry < file-path >
- * ifinance-admin import industry < file-path >
+ * ifinance-admin industry list
+ * ifinance-admin industry add < name >
+ * ifinance-admin industry show < id >
+ * ifinance-admin industry update < id >
+ * ifinance-admin industry export < file-path >
+ * ifinance-admin industry import < file-path >
 * scraper-tool
- * ifinance-admin list scraper
- * ifinance-admin add scraper < name >
- * ifinance-admin show scraper < id >
- * ifinance-admin update scraper < id >
- * ifinance-admin export scraper < file-path >
- * ifinance-admin import scraper < file-path >
+ * ifinance-admin scraper list
+ * ifinance-admin scraper add < name >
+ * ifinance-admin scraper show < id >
+ * ifinance-admin scraper update < id >
+ * ifinance-admin scraper export < file-path >
+ * ifinance-admin scraper import < file-path >
