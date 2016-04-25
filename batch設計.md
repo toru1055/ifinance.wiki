@@ -6,10 +6,20 @@
 * jp.thotta.ifinance.batch.util
 
 ## scraper.newsパッケージの構成
-* JsoupのDocumentを入れるとList< News >を返す感じ？
-* urlを入れるとList< News >を返す感じ？
-* BaseScraper
+* NewsScraperFactoryクラス
+ * fields: Map< String, NewsScraper >
+ * static NewsScraper create(String scraperName)
+ * static NewsScraper create(Integer scraperId)
+ * static NewsScraper createBySubscription(Integer subscriptionId)
+* NewsScraperインターフェース
+ * List< News > getNewsList(String url)
+* BaseNewsScraper抽象クラス
  * 共通の処理
+ * List< News > getNewsList(String url)
+ * List< News > getNewsList(Document doc)
+
+## scraper.news.implパッケージの構成
+* NewsScraperの実装クラスを追加していく
 
 ## utilパッケージ
 * HttpGet
