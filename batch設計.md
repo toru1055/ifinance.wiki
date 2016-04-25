@@ -6,3 +6,4 @@
 * jp.thotta.ifinance.batch.util
 
 ## scraperパッケージの構成
+* JsoupのDocumentを入れるとList< News >を返す感じ？
