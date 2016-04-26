@@ -25,3 +25,7 @@
 * HttpGet
  * urlからDocumentを取得する
  * retry処理とか、いろいろ設定入れる
+
+## toolパッケージ
+* Initializerクラス
+ * mainを持つ、NewsScraperの登録
