@@ -25,7 +25,12 @@
 * HttpGet
  * urlからDocumentを取得する
  * retry処理とか、いろいろ設定入れる
+* XmlGet
+ * HttpGetを継承
 
-## toolパッケージ
-* Initializerクラス
- * mainを持つ、NewsScraperの登録
+## jobパッケージ
+### SubscriptionReaderクラス
+* 概要
+ * 購読URLを順次クロールしていく
+ * デーモン用メソッドとバッチ用メソッドの両方を作る
+ * デーモンの場合は購読間隔をちゃんと守る
