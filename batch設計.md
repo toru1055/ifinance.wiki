@@ -34,3 +34,6 @@
  * 購読URLを順次クロールしていく
  * デーモン用メソッドとバッチ用メソッドの両方を作る
  * デーモンの場合は購読間隔をちゃんと守る
+* fileds
+ * Map< Integer, Subscription > subscriptionMap
+ * Map< Integer, Date > lastReadDate: 最後に購読した日時
