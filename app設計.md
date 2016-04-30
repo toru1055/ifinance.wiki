@@ -5,6 +5,7 @@
 * タイムライン形式でNewsListViewを表示（底までスクロールしたら次のNewsListを取得する感じのやつ）
 * NewsListの引っ張り更新機能
  * [Swipe to Refresh](http://developer.android.com/intl/ja/training/swipe/add-swipe-interface.html)
+* WEB APIを用いてNewsList取得
 * APIを叩くタイミング制御(最終取得時間を保持)
 * タブごとにClick順か新着順かを選べる機能
 * クリック通知とユニーク制御
