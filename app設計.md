@@ -7,7 +7,8 @@
  * [Swipe to Refresh](http://developer.android.com/intl/ja/training/swipe/add-swipe-interface.html)
 * WEB APIを用いてNewsList取得
  * [Network Ops](http://developer.android.com/intl/ja/training/basics/network-ops/index.html)
-* APIを叩くタイミング制御(最終取得時間を保持)
+* APIを叩くタイミング制御
+ * [Loader](http://developer.android.com/intl/ja/guide/components/loaders.html)
 * タブごとにClick順か新着順かを選べる機能
 * クリック通知とユニーク制御
 * 設定画面で業種一覧表示と登録（SharedPreference)
