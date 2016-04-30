@@ -6,7 +6,8 @@
  * [Swipe to Refresh](http://developer.android.com/intl/ja/training/swipe/add-swipe-interface.html)
 * [WEB APIを用いてNewsList取得](http://rei19.hatenablog.com/entry/2014/07/25/230014)
 * APIを叩くタイミング制御
- * [Loader](http://developer.android.com/intl/ja/guide/components/loaders.html)
+ * [Loader](http://developer.android.com/intl/ja/guide/components/loaders.html)でやってくれる？
+ * もしくは、最終データ取得日時を保存しておく
 * タイムライン形式でNewsListViewを表示（底までスクロールしたら次のNewsListを取得する感じのやつ）
 * タブごとにClick順か新着順かを選べる機能
 * クリック通知とユニーク制御
@@ -20,3 +21,4 @@
 * ユーザーがクリックしたNewsリストを保持する
 * ユーザーがストックしたNewsリストを保持する
 * 各タブのソートモードを保持する
+* 最終データ取得日時を保持する
