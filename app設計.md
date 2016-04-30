@@ -7,6 +7,8 @@
  * [Swipe to Refresh](http://developer.android.com/intl/ja/training/swipe/add-swipe-interface.html)
 * WEB APIを用いてNewsList取得
  * [Network Ops](http://developer.android.com/intl/ja/training/basics/network-ops/index.html)
+ * [ListView](http://developer.android.com/intl/ja/guide/topics/ui/layout/listview.html)
+ * [Loader](http://developer.android.com/intl/ja/guide/components/loaders.html)
 * APIを叩くタイミング制御
  * [Loader](http://developer.android.com/intl/ja/guide/components/loaders.html)
 * タブごとにClick順か新着順かを選べる機能
