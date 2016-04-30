@@ -4,10 +4,7 @@
  * [Swipe Views with Tabs](http://developer.android.com/intl/ja/training/implementing-navigation/lateral.html)
 * NewsListの引っ張り更新機能
  * [Swipe to Refresh](http://developer.android.com/intl/ja/training/swipe/add-swipe-interface.html)
-* WEB APIを用いてNewsList取得
- * [Network Ops](http://developer.android.com/intl/ja/training/basics/network-ops/index.html)
- * [ListView](http://developer.android.com/intl/ja/guide/topics/ui/layout/listview.html)
- * [Loader](http://developer.android.com/intl/ja/guide/components/loaders.html)
+* [WEB APIを用いてNewsList取得](http://rei19.hatenablog.com/entry/2014/07/25/230014)
 * APIを叩くタイミング制御
  * [Loader](http://developer.android.com/intl/ja/guide/components/loaders.html)
 * タイムライン形式でNewsListViewを表示（底までスクロールしたら次のNewsListを取得する感じのやつ）
