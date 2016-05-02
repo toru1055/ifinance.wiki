@@ -80,5 +80,6 @@
 * ｃlass AsyncTaskLoader
  * WebApiを叩いて、業種一覧を取得
  * 取得できたらDBを更新し、一覧を表示する
+* [CheckBox](http://developer.android.com/intl/ja/guide/topics/ui/controls/checkbox.html)
 
 ### DetailNewsActivity
