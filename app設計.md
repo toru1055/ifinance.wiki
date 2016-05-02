@@ -42,35 +42,36 @@
 * 概要
  * 対象業種のニュース一覧を表示
  * タグの中身
- * extends Fragment
+ * extends Fragment or ListFragment
  * implements LoaderManager.LoaderCallbacks
 * void onViewCreated
  * NewsListLoaderをキックする
 * class NewsListLoader extends AsyncTaskLoader
- * List< NewsEntry > を取得する
+ * List< NewsBean > を取得する
  * ListViewとうまく繋げる。Adapter使う。
+* class NewsListAdapter
+ * extends ArrayAdapter< NewsBean >
 
 ### common
 #### DbHelper extends SQLiteOpenHelper
-* Industryテーブル
- * Integer id
- * String name
- * Boolean isReading
- * Date lastUpdated
- * String sortMode
-* Newsテーブル
- * Integer id
- * String url
- * String title
- * String description
- * String subscriptionName
- * Date pubDate
- * Integer industryId
- * Integer clicks
- * Boolean isStocked
+#### IndustryBean
+* Integer id
+* String name
+* Boolean isReading
+* Date lastUpdated
+* String sortMode
 
-#### IndustryEntry
-#### NewsEntry
+#### NewsBean
+* Integer id
+* String url
+* String title
+* String description
+* String subscriptionName
+* Date pubDate
+* Integer industryId
+* Integer clicks
+* Boolean isStocked
+
 
 ### SettingActivity
 * onCreate
