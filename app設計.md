@@ -54,12 +54,22 @@
 
 ### common
 #### DbHelper extends SQLiteOpenHelper
-#### IndustryBean
-* Integer id
-* String name
-* Boolean isReading
-* Date lastUpdated
-* String sortMode
+
+
+#### Industry
+* fields
+ * Integer id
+ * String name
+ * Boolean isReading
+ * Date lastUpdated
+ * String sortMode
+* methods
+ * public static boolean isEmpty(SQLiteDatabase db)
+ * public static void updateAll(SQLiteDatabase db, List< Industry > industries)
+ * public static List< Industry > list(SQLiteDatabase db)
+ * public static List< Industry > readingList(SQLiteDatabase db)
+ * public static Industry find(SQLiteDatabase db, Integer id)
+ * public void update(SQLiteDatabase db)
 
 #### NewsBean
 * Integer id
