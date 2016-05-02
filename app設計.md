@@ -68,6 +68,7 @@
 ### SettingActivity
 * onCreate
  * AsyncTaskLoaderをキック
+ * implements LoaderManager.LoaderCallbacks< >
 * ｃlass AsyncTaskLoader
  * WebApiを叩いて、業種一覧を取得
  * 取得できたらDBを更新し、一覧を表示する
