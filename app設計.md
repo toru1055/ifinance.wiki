@@ -18,10 +18,12 @@
 ### データ要件
 * WEB APIから取得した業種リストを保持する
 * ユーザーが選択した業種リストを保持する
+* 各タブ（業種）のソートモードを保持する
+* 最終データ取得日時を保持する
 * ユーザーがクリックしたNewsリストを保持する
 * ユーザーがストックしたNewsリストを保持する
-* 各タブのソートモードを保持する
-* 最終データ取得日時を保持する
+
+### データベース設計
 
 ## クラス設計
 ### MainActivity extends FragmentActivity
@@ -41,6 +43,24 @@
  * タブの中身で、対象業種のニュース一覧を表示
 * void onViewCreated
 
+### common
+#### DbHelper extends SQLiteOpenHelper
+* Industryテーブル
+ * Integer id
+ * String name
+ * Boolean isReading
+ * Date lastUpdated
+ * String sortMode
+* Newsテーブル
+ * Integer id
+ * String url
+ * String title
+ * String description
+ * String subscriptionName
+ * Date pubDate
+ * Integer industryId
+ * Integer clicks
+ * Boolean isStocked
 
 ### SettingActivity
 
