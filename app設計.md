@@ -22,3 +22,26 @@
 * ユーザーがストックしたNewsリストを保持する
 * 各タブのソートモードを保持する
 * 最終データ取得日時を保持する
+
+## クラス設計
+### MainActivity extends FragmentActivity
+* void onCreate
+ * 業種テーブルが空、もしくは登録業種が一つもDB内に存在しない場合、SettingActivityを起動
+ * TabManagerFragmentをセットする
+
+#### TabManagerFragment extends Fragment
+* void onCreate
+ * 配下のタブ要素のリスト：List< ContentFragment > を作成する
+* void onViewCreated
+ * SlidingTabLayoutにAdapter付きViewPagerをセットする
+* class FragmentPagerAdapterを継承したものを実装する
+
+#### ContentFragment entends Fragment
+* 概要
+ * タブの中身で、対象業種のニュース一覧を表示
+* void onViewCreated
+
+
+### SettingActivity
+
+### DetailNewsActivity
