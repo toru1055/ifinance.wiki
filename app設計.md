@@ -38,10 +38,17 @@
  * SlidingTabLayoutにAdapter付きViewPagerをセットする
 * class FragmentPagerAdapterを継承したものを実装する
 
-#### ContentFragment entends Fragment
+#### ContentFragment
 * 概要
- * タブの中身で、対象業種のニュース一覧を表示
+ * 対象業種のニュース一覧を表示
+ * タグの中身
+ * extends Fragment
+ * implements LoaderManager.LoaderCallbacks
 * void onViewCreated
+ * NewsListLoaderをキックする
+* class NewsListLoader extends AsyncTaskLoader
+ * List< NewsEntry > を取得する
+ * ListViewとうまく繋げる。Adapter使う。
 
 ### common
 #### DbHelper extends SQLiteOpenHelper
